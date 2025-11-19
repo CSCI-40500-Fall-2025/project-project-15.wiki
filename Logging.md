@@ -14,7 +14,7 @@
 
 ## Monitoring Console
 - Console: [Better Stack Logtail](https://betterstack.com/logs/). The source is configured to receive logs at the ingestion endpoint `https://s1597068.eu-nbg-2.betterstackdata.com`.
-- Dashboard URL: Access your Better Stack dashboard to view logs in real-time. Share the dashboard URL and credentials via Brightspace as required.
+- Dashboard URL: Access your Better Stack dashboard to view logs in real-time. Shared the dashboard URL and credentials via Brightspace as required.
 - Token wiring: set `LOGTAIL_SOURCE_TOKEN=<source_token>` in local environment or hosting provider secrets; leave it unset in CI to honour the "no CI ingestion" rule.
 - Log ingestion happens in real time via HTTP POST requests; expect events to surface within one second of emission.
 
