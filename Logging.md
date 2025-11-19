@@ -25,15 +25,16 @@
   - https://github.com/CSCI-40500-Fall-2025/project-project-15/actions/runs/19511577678/job/55852405236
 
 ## Reference Links
-- Framework config (BetterStackHandler class and configure_logging function): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L22-L99
+- Framework config (BetterStackHandler class and configure_logging function): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L22
 
-- Critical credential validation (CRITICAL level): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L112
+- Critical credential validation (CRITICAL level): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L104
 
-- README generation lifecycle (INFO/ERROR levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L120-L176
+- README generation lifecycle (INFO/ERROR levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L120
 
-- File scanning + commit ingestion (DEBUG/INFO/WARNING levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L181-L258
+- File scanning + commit ingestion (DEBUG/INFO/WARNING levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L179
 
-- Output lifecycle (DEBUG/INFO levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L278-L282
+
+- Output lifecycle (DEBUG/INFO levels): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/37a0359f7e63db390b581650fffd00a8ef9599c2/prototype.py#L253
 
 ## Submission Checklist
 1. Capture a recent GitHub Actions run URL after pushing these changes; confirm the logs show `DEBUG` statements. (Link provided above)
