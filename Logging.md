@@ -22,10 +22,13 @@
 - Provide a permalink to the latest successful run (Actions → workflow run → copy URL) when submitting the deliverable.
 
 ## Reference Links
-- Framework config: `prototype.py#L14-L55`
-- Critical credential validation: `prototype.py#L61-L71`
-- README generation lifecycle (INFO/ERROR): `prototype.py#L73-L135`
-- File scanning + commit ingestion (DEBUG/INFO/WARNING): `prototype.py#L137-L212`
+- Framework config: 'https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L23'
+
+- Critical credential validation: 'https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63'
+
+- README generation lifecycle (INFO/ERROR): `https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63prototype.py#L73-L135`
+
+- File scanning + commit ingestion (DEBUG/INFO/WARNING): `https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63prototype.py#L137-L212`
 - Output lifecycle (DEBUG/INFO): `prototype.py#L218-L236`
 
 ## Submission Checklist
