@@ -12,7 +12,7 @@
 
 ## Monitoring Console
 - Console: [Better Stack Logtail](https://betterstack.com/logs/). Create a source named “README Automation” and store the generated token in a secrets manager.
-- URL pattern: `https://betterstack.com/logs/team/<team-id>/source/<source-id>`. Replace `<team-id>`/`<source-id>` with the values from your workspace and share credentials via Brightspace as required.
+- URL pattern: s1597068.eu-nbg-2.betterstackdata.com with the values from your workspace and share credentials via Brightspace as required.
 - Token wiring: set `LOGTAIL_SOURCE_TOKEN=<source_token>` in local `.env` or hosting provider secrets; leave it unset in CI to honour the “no CI ingestion” rule.
 - Log tailing happens in real time; expect events to surface within one second of emission.
 
