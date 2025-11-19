@@ -24,12 +24,12 @@
 ## Reference Links
 - Framework config: 'https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L23'
 
-- Critical credential validation: 'https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63'
+- Critical credential validation: https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63
 
-- README generation lifecycle (INFO/ERROR): `https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63prototype.py#L73-L135`
+- README generation lifecycle (INFO/ERROR): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L73-L135
 
-- File scanning + commit ingestion (DEBUG/INFO/WARNING): `https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L63prototype.py#L137-L212`
-- Output lifecycle (DEBUG/INFO): `prototype.py#L218-L236`
+- File scanning + commit ingestion (DEBUG/INFO/WARNING): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L137-L212
+- Output lifecycle (DEBUG/INFO): https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L218-L236
 
 ## Submission Checklist
 1. Capture a recent GitHub Actions run URL after pushing these changes; confirm the logs show `DEBUG` statements.
