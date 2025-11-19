@@ -19,7 +19,9 @@
 ## CI Configuration
 - `.github/workflows/main.yml` exports `LOG_LEVEL=DEBUG`, ensuring the test job shows the most verbose stream.
 - Because `CI` is automatically set by GitHub Actions, no external streaming occurs during CI runs, keeping the monitoring console focused on runtime environments.
-- Latest CI Permalink (Run prototype.py to demonstrate logging): https://github.com/CSCI-40500-Fall-2025/project-project-15/actions/runs/19510613811/job/55849079677
+- Latest CI Run Permalink, Go to -> (Run prototype.py to demonstrate logging)
+
+ https://github.com/CSCI-40500-Fall-2025/project-project-15/actions/runs/19511577678/job/55852405236
 
 ## Reference Links
 - Framework config: 'https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/386d25e6ef5a4fe51b644a0a9c96461cc5492370/prototype.py#L23'
