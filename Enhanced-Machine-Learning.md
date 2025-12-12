@@ -9,7 +9,9 @@ The enhanced ML component generates structured project metadata (tags, category,
 3. **Embedding metadata in README** — Makes ML output visible in the generated README
 4. **Tracking metrics** — Records generation success rate, latency, and usage statistics
 
-### How It Works
+### How It Works:
+
+Example: https://github.com/CSCI-40500-Fall-2025/project-project-15/blob/d053a0d5b923fe802f5990cf0583db43f6afa293/project_metadata.json
 
 1. **Metadata Generation**: When the README automation runs, the ML component analyzes:
    - Recent commit messages (last 20 commits)
