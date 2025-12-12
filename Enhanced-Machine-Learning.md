@@ -1,10 +1,4 @@
-# Enhanced Machine Learning
 
-## Task Number
-
-**Task #1** — Take action on behalf of the user based on ML output
-
-## Enhanced Learning Component: "Auto-Enrichment + Write-Back"
 
 ### What It Does
 
